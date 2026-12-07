@@ -1,0 +1,22 @@
+{
+ "name": "Candy Snake",
+ "short_name": "Candy Snake",
+ "description": "The classic snake game, sweeter. Swipe or use the arrow keys to steer, eat candies to grow and do not bite your own tail. The walls wrap around, and every candy makes you a little faster.",
+ "start_url": "candy-snake.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "candy-snake-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

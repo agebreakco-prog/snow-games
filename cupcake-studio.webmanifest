@@ -1,0 +1,22 @@
+{
+ "name": "Cupcake Studio",
+ "short_name": "Cupcake Stud",
+ "description": "Run a tiny bakery. Read each customer's order, pick the wrapper, frosting and topping, then press Serve. Correct orders add time to the clock, wrong ones cost time. How many cupcakes can you serve?",
+ "start_url": "cupcake-studio.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "cupcake-studio-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

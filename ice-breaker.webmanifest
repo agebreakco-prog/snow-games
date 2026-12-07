@@ -1,0 +1,22 @@
+{
+ "name": "Ice Breaker",
+ "short_name": "Ice Breaker",
+ "description": "Classic brick breaking on ice. Move the paddle, launch the snowball and shatter every ice block. Hit the paddle off-centre to steer. Thicker blocks need two hits in later levels.",
+ "start_url": "ice-breaker.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "ice-breaker-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

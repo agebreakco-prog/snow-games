@@ -1,0 +1,22 @@
+{
+ "name": "Gift Catcher",
+ "short_name": "Gift Catcher",
+ "description": "Slide your sleigh basket to catch falling presents and dodge the lumps of coal. Speed rises the longer you last - how many gifts can you save? Drag, tap or use the arrow keys.",
+ "start_url": "gift-catcher.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "gift-catcher-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

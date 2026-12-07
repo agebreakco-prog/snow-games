@@ -1,0 +1,22 @@
+{
+ "name": "Cozy Memory",
+ "short_name": "Cozy Memory",
+ "description": "Flip two cards at a time and find all the matching pairs before the clock runs out. Every round adds more cards. A gentle brain trainer with soft colours and simple shapes.",
+ "start_url": "cozy-memory.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "cozy-memory-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

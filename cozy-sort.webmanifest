@@ -1,0 +1,22 @@
+{
+ "name": "Cozy Sort",
+ "short_name": "Cozy Sort",
+ "description": "Tap a tube, then tap another to move the top ball. A ball can only go onto the same colour or into an empty tube. Sort every colour into its own tube. Levels get bigger as you go.",
+ "start_url": "cozy-sort.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "cozy-sort-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

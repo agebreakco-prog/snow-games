@@ -1,0 +1,22 @@
+{
+ "name": "Ornament Merge",
+ "short_name": "Ornament Mer",
+ "description": "Swipe the board to slide every ornament. Two matching ornaments merge into a bigger one and double their number. Plan your moves, keep space free and chase the biggest ornament.",
+ "start_url": "ornament-merge.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "ornament-merge-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

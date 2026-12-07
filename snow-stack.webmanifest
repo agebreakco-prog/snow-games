@@ -1,0 +1,22 @@
+{
+ "name": "Snow Stack",
+ "short_name": "Snow Stack",
+ "description": "Tap to drop each sliding snow block onto the tower. Anything hanging over the edge is sliced off, so time it right. Perfect drops keep the block full width. One-tap stacking for all ages.",
+ "start_url": "snow-stack.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "snow-stack-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

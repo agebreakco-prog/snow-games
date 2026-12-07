@@ -1,0 +1,22 @@
+{
+ "name": "Snowman Pop",
+ "short_name": "Snowman Pop",
+ "description": "Snowmen pop out of the snow holes. Tap them fast for points, but leave the grumpy ice blocks alone or you lose points and time. A quick reflex game for all ages.",
+ "start_url": "snowman-pop.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "snowman-pop-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

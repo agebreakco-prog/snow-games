@@ -1,0 +1,22 @@
+{
+ "name": "Reindeer Glide",
+ "short_name": "Reindeer Gli",
+ "description": "Tap to give the little reindeer a lift and glide through the gaps between the icicle pillars on a starry night. Each gap is a point, and the pillars speed up as you go.",
+ "start_url": "reindeer-glide.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "reindeer-glide-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}

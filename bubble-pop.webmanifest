@@ -1,0 +1,22 @@
+{
+ "name": "Bubble Pop Rush",
+ "short_name": "Bubble Pop R",
+ "description": "Tap the bubbles before they float off the top. Bubbles in the target colour are worth double, and popping them in a row builds a combo. Let 10 escape and the round ends.",
+ "start_url": "bubble-pop.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "portrait",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "bubble-pop-icon.jpg",
+   "sizes": "512x512",
+   "type": "image/jpeg",
+   "purpose": "any"
+  }
+ ]
+}
